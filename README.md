@@ -1,3 +1,3 @@
 # Regina Edith Arthur
-**Aspiring AI Engineer** 
+**AI Engineer** 
 
